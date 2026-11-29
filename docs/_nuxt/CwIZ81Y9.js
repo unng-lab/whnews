@@ -1,1 +1,0 @@
-import{_ as e}from"./D-rakCrm.js";import{_ as r,e as t,o as c}from"./LVUTNlUi.js";import"./Crh--EyB.js";import"./owcNxC9V.js";import"./B1m8TqwM.js";import"./DLcptoMh.js";const n={};function _(s,m){const o=e;return c(),t(o,{home:""})}const h=r(n,[["render",_]]);export{h as default};
