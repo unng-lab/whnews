@@ -1,1 +1,0 @@
-import{_ as e}from"./CVpGuNi-.js";import{f as s,g as n,e as a,i as c,o as i}from"./CF_Iov3W.js";import"./2_WQ8vnj.js";import"./BF1madt-.js";import"./BtdlFALE.js";const g={__name:"index",setup(m){const o=s(),t=n(()=>String(o.params.id));return(p,_)=>{const r=e;return i(),a(r,{id:c(t)},null,8,["id"])}}};export{g as default};
