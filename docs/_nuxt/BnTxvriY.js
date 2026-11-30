@@ -1,1 +1,0 @@
-import{_ as r}from"./BYS-vugW.js";import{_ as c,e,o as t}from"./PDm3VWEt.js";import"./C_kRORO4.js";import"./uX-49SIQ.js";const n={};function _(s,a){const o=r;return t(),e(o,{kind:"worlds"})}const d=c(n,[["render",_]]);export{d as default};
