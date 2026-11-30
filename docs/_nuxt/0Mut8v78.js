@@ -1,1 +1,0 @@
-import{_ as e}from"./C7kwjbb2.js";import{f as s,g as n,e as a,i as c,o as i}from"./CJ_jMKmr.js";import"./Bs1yc3JC.js";import"./D0gNWJjc.js";import"./DJmitAwZ.js";const g={__name:"index",setup(m){const o=s(),t=n(()=>String(o.params.id));return(p,_)=>{const r=e;return i(),a(r,{id:c(t)},null,8,["id"])}}};export{g as default};
