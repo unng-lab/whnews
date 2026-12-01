@@ -1,0 +1,1 @@
+import{_ as r}from"./PEW_MaP4.js";import{f as s,g as n,e as a,i,o as c}from"./DgGEX0RB.js";import"./DbAvHCxR.js";import"./C_g5XjzF.js";import"./DwNthE0O.js";const x={__name:"index",setup(m){const o=s(),t=n(()=>String(o.params.id));return(p,_)=>{const e=r;return c(),a(e,{kind:"worlds",id:i(t)},null,8,["id"])}}};export{x as default};
