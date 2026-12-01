@@ -1,1 +1,0 @@
-import{_ as r}from"./DRtOmhlG.js";import{_ as c,e,o as t}from"./DOjrWPt0.js";import"./CjW3jWcK.js";import"./CwT8ijj4.js";const n={};function _(s,a){const o=r;return t(),e(o,{kind:"worlds"})}const d=c(n,[["render",_]]);export{d as default};
