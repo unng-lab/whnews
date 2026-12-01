@@ -1,0 +1,1 @@
+import{_ as e}from"./CROUyexP.js";import{_ as c,e as r,o as t}from"./DohfN7uV.js";import"./DNamBnK5.js";import"./_sNdXJBt.js";const n={};function s(_,a){const o=e;return t(),r(o,{kind:"systems"})}const d=c(n,[["render",s]]);export{d as default};
