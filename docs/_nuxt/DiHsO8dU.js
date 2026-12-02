@@ -1,0 +1,1 @@
+import{_ as r}from"./D_wgCrF0.js";import{_ as c,e,o as t}from"./BuyrGTrF.js";import"./DyEfgUaL.js";import"./C430bGHP.js";const n={};function _(s,a){const o=r;return t(),e(o,{kind:"worlds"})}const d=c(n,[["render",_]]);export{d as default};
