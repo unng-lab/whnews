@@ -1,1 +1,0 @@
-import{_ as s}from"./DIVIMeCx.js";import{f as r,g as n,e as a,i,o as c}from"./CwtQuvjl.js";import"./QCWKjF1_.js";import"./CAeWoap4.js";import"./Dri1Jyak.js";const x={__name:"index",setup(m){const o=r(),t=n(()=>String(o.params.id));return(p,_)=>{const e=s;return c(),a(e,{kind:"systems",id:i(t)},null,8,["id"])}}};export{x as default};
