@@ -1,1 +1,0 @@
-import{_ as e}from"./CraNAFIn.js";import{_ as c,e as r,o as t}from"./B0gozh7P.js";import"./C9UNGU7r.js";import"./B24O6UoZ.js";const n={};function s(_,a){const o=e;return t(),r(o,{kind:"systems"})}const d=c(n,[["render",s]]);export{d as default};

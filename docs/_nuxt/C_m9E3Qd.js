@@ -1,1 +1,0 @@
-import{_ as r}from"./CraNAFIn.js";import{_ as c,e,o as t}from"./B0gozh7P.js";import"./C9UNGU7r.js";import"./B24O6UoZ.js";const n={};function _(s,a){const o=r;return t(),e(o,{kind:"worlds"})}const d=c(n,[["render",_]]);export{d as default};
