@@ -1,1 +1,0 @@
-import{_ as e}from"./XFJG1oRr.js";import{_ as r,e as t,o as c}from"./BPs-VQGp.js";import"./Ce-1sv8F.js";import"./B8LoCy-U.js";import"./CfzEJD46.js";import"./C-WUNmhv.js";const n={};function _(s,m){const o=e;return c(),t(o,{home:""})}const h=r(n,[["render",_]]);export{h as default};
