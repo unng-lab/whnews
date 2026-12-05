@@ -1,0 +1,1 @@
+import{_ as r}from"./CP06--j2.js";import{f as s,g as n,e as a,i,o as c}from"./lA0CqYX8.js";import"./CBhaXDp5.js";import"./Es-gDKqt.js";import"./iHoZo6vQ.js";const x={__name:"index",setup(m){const o=s(),t=n(()=>String(o.params.id));return(p,_)=>{const e=r;return c(),a(e,{kind:"worlds",id:i(t)},null,8,["id"])}}};export{x as default};
